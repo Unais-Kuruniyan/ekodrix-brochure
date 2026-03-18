@@ -1,4 +1,4 @@
-$filePath = 'C:\Users\USER\Downloads\ekodrix Brochure\ekodrix-brochure1.html'
+$filePath = 'C:\Users\USER\Downloads\ekodrix Brochure\index.html'
 $content = [System.IO.File]::ReadAllText($filePath)
 $endTag = '</html>'
 $idx = $content.IndexOf($endTag)
